@@ -352,22 +352,34 @@
       list-style: none;
       margin: 0;
       padding: 0;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+      gap: 0;
+      border-top: 1px solid var(--line);
+      border-left: 1px solid var(--line);
+      border-radius: 12px;
+      overflow: hidden;
     }
 
     .record-tags li {
-      display: inline-flex;
+      display: flex;
       align-items: center;
-      min-height: 36px;
-      padding: 6px 13px;
-      border-radius: 999px;
+      justify-content: center;
+      min-height: 44px;
+      padding: 8px 10px;
       background: var(--surface-soft);
-      border: 1px solid var(--line);
-      font-size: 13.5px;
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      font-size: 13px;
       font-weight: 700;
       color: var(--text);
+      text-align: center;
+      line-height: 1.3;
+    }
+
+    .record-tags li.record-more {
+      color: var(--accent);
+      background: var(--accent-soft);
     }
 
     .record-note {
@@ -619,8 +631,18 @@
         <li>맘스스토리</li>
         <li>성화푸드</li>
         <li>피어리</li>
+        <li>에스카샤</li>
+        <li>디자인21</li>
+        <li>동양생명</li>
+        <li>로즈메리병원</li>
+        <li>라메르병원</li>
+        <li>마프라</li>
+        <li>당진물류센터</li>
+        <li>코코로드</li>
+        <li>이화청국장</li>
         <li>CLUB GRO (Thailand)</li>
         <li>DONQUIXOTE BIO</li>
+        <li class="record-more">외 국내외 100여 개사 등</li>
       </ul>
     </section>
 
