@@ -168,12 +168,24 @@
       box-shadow:0 -6px 20px rgba(0,0,0,.08);
     }
     .sticky-bar .btn{flex:1;min-height:48px;padding:0 10px;font-size:15px}
+    .hero-photo{margin:24px 0 18px;border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08);box-shadow:0 18px 40px rgba(0,0,0,.28)}
+    .hero-photo img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+    .photo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    .photo-card{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--surface);box-shadow:var(--shadow)}
+    .photo-card img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+    .photo-card figcaption{padding:9px 10px 11px;font-size:13px;font-weight:700;color:var(--muted);line-height:1.35}
+    @media (max-width:640px){
+      .photo-grid{grid-template-columns:repeat(2,1fr);gap:8px}
+      .photo-card figcaption{font-size:12px;padding:7px 8px 9px}
+    }
+    .photo-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 20px}
+    .photo-strip figure{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--surface);box-shadow:var(--shadow)}
+    .photo-strip img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+    .photo-strip figcaption{padding:8px 6px;font-size:12.5px;font-weight:700;color:var(--muted);text-align:center;line-height:1.3}
+    @media (max-width:520px){.photo-strip{gap:8px}.photo-strip figcaption{font-size:11px;padding:6px 4px}}
     @media (prefers-reduced-motion:reduce){
       *{transition:none!important;scroll-behavior:auto!important}
     }
-  
-    .hero-photo{margin:24px 0 18px;border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08);box-shadow:0 18px 40px rgba(0,0,0,.28)}
-    .hero-photo img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
   </style>
   <script type="application/ld+json">
 {
@@ -243,6 +255,40 @@
         <div class="stat"><strong>대구 동구</strong><span>효동로6길 118</span></div>
     </div>
 
+
+    <section class="section" id="gallery">
+      <div class="wrap">
+        <p class="kicker">실제 촬영 화보</p>
+        <h2>포시즌패밀리 대구점 실제 가족 화보</h2>
+        <p class="section-lead">대구점 공식 홈페이지에 공개된 실제 촬영 사진을 모아 소개합니다.</p>
+        <div class="photo-grid">
+      <figure class="photo-card">
+        <img src="../assets/fourseason-daegu-g1.jpg" alt="3대 가족이 스튜디오에서 함께 찍은 가족 화보" width="800" height="600" loading="lazy" />
+        <figcaption>3대가 함께한 스튜디오 가족 화보</figcaption>
+      </figure>
+      <figure class="photo-card">
+        <img src="../assets/fourseason-daegu-g2.jpg" alt="거실 세트에서 반려견과 함께 촬영한 가족사진" width="800" height="600" loading="lazy" />
+        <figcaption>거실 세트에서 반려견과 함께</figcaption>
+      </figure>
+      <figure class="photo-card">
+        <img src="../assets/fourseason-daegu-g3.jpg" alt="한복을 입고 잔칫상을 차려 촬영한 칠순·팔순 기념 가족사진" width="800" height="600" loading="lazy" />
+        <figcaption>한복과 잔칫상으로 차린 기념 촬영</figcaption>
+      </figure>
+      <figure class="photo-card">
+        <img src="../assets/fourseason-daegu-g4.jpg" alt="두 사람이 나란히 서서 찍은 리마인드 촬영 컷" width="800" height="600" loading="lazy" />
+        <figcaption>두 사람의 리마인드 촬영</figcaption>
+      </figure>
+      <figure class="photo-card">
+        <img src="../assets/fourseason-daegu-g5.jpg" alt="3대가 서로를 안고 웃는 가족 화보" width="800" height="600" loading="lazy" />
+        <figcaption>3대가 서로를 안고 웃는 순간</figcaption>
+      </figure>
+      <figure class="photo-card">
+        <img src="../assets/fourseason-daegu-g6.jpg" alt="흑백으로 담은 세대별 가족 초상" width="800" height="600" loading="lazy" />
+        <figcaption>흑백으로 담은 가족 초상</figcaption>
+      </figure>
+        </div>
+      </div>
+    </section>
 
     <section class="section">
       <div class="wrap">
