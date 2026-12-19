@@ -394,6 +394,22 @@
       font-size: 12.5px;
       color: var(--text-muted);
     }
+  
+    .card-media {
+      margin: -18px -18px 14px;
+      border-radius: calc(var(--radius) - 1px) calc(var(--radius) - 1px) 0 0;
+      overflow: hidden;
+      background: var(--surface-soft);
+      aspect-ratio: 16 / 10;
+    }
+
+    .card-media img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
   </style>
 </head>
 <body>
@@ -431,6 +447,9 @@
       <!-- 1. 포시즌패밀리 안양점 -->
       <article class="card" data-category="studio">
         <div>
+          <figure class="card-media">
+            <img src="assets/fourseason-anyang.jpg" alt="포시즌패밀리 안양점 3대 대가족 스튜디오 가족사진" width="1200" height="750" loading="lazy" />
+          </figure>
           <div class="card-top">
             <span class="tag studio">가족사진 스튜디오</span>
             <span class="region">안양·과천·군포</span>
@@ -451,6 +470,9 @@
       <!-- 2. 포시즌패밀리 대구점 -->
       <article class="card" data-category="studio">
         <div>
+          <figure class="card-media">
+            <img src="assets/fourseason-daegu.jpg" alt="포시즌패밀리 대구점 한복 칠순 기념 가족사진" width="1200" height="750" loading="lazy" />
+          </figure>
           <div class="card-top">
             <span class="tag studio">가족사진 스튜디오</span>
             <span class="region">대구 동구</span>
@@ -471,6 +493,9 @@
       <!-- 2-1. 포시즌패밀리 대구달서점 -->
       <article class="card" data-category="studio">
         <div>
+          <figure class="card-media">
+            <img src="assets/fourseason-dalseo.jpg" alt="포시즌패밀리 대구달서점 화이트 컨셉 가족 화보" width="1200" height="750" loading="lazy" />
+          </figure>
           <div class="card-top">
             <span class="tag studio">가족사진 스튜디오</span>
             <span class="region">대구 달서구</span>
@@ -491,6 +516,9 @@
       <!-- 3. 포시즌패밀리 부산해운대점 -->
       <article class="card" data-category="studio">
         <div>
+          <figure class="card-media">
+            <img src="assets/fourseason-haeundae.jpg" alt="포시즌패밀리 부산해운대점 가족 기념 촬영" width="1200" height="750" loading="lazy" />
+          </figure>
           <div class="card-top">
             <span class="tag studio">가족사진 스튜디오</span>
             <span class="region">부산 해운대</span>
@@ -511,6 +539,9 @@
       <!-- 4. 포시즌패밀리 울산점 -->
       <article class="card" data-category="studio">
         <div>
+          <figure class="card-media">
+            <img src="assets/fourseason-ulsan.jpg" alt="포시즌패밀리 울산점 한복 대가족 가족사진" width="1200" height="750" loading="lazy" />
+          </figure>
           <div class="card-top">
             <span class="tag studio">가족사진 스튜디오</span>
             <span class="region">울산 남구</span>
@@ -531,6 +562,9 @@
       <!-- 5. 시그널스튜디오 강남점 -->
       <article class="card" data-category="studio">
         <div>
+          <figure class="card-media">
+            <img src="assets/signal-gangnam.jpg" alt="시그널스튜디오 강남점 자연광 가족 화보" width="1200" height="750" loading="lazy" />
+          </figure>
           <div class="card-top">
             <span class="tag studio">가족사진 스튜디오</span>
             <span class="region">서울 강남·개포</span>
@@ -551,6 +585,9 @@
       <!-- 6. 에버퓨리 -->
       <article class="card" data-category="care">
         <div>
+          <figure class="card-media">
+            <img src="assets/everpuri.jpg" alt="에버퓨리 홈케어 상담 현장" width="1200" height="750" loading="lazy" />
+          </figure>
           <div class="card-top">
             <span class="tag care">홈케어 · 태양광 청소</span>
             <span class="region">대구·창원·전국</span>
@@ -581,6 +618,9 @@
       <!-- 7. 이나바창고 아진하모니 -->
       <article class="card" data-category="warehouse">
         <div>
+          <figure class="card-media">
+            <img src="assets/ajin-inaba.jpg" alt="전원주택에 설치된 이나바 조립식 창고와 차고" width="1200" height="750" loading="lazy" />
+          </figure>
           <div class="card-top">
             <span class="tag biz">조립식 창고 · 주차장</span>
             <span class="region">전국 설치</span>
@@ -601,6 +641,9 @@
       <!-- 8. 전국공장박사 · 대구공장박사 -->
       <article class="card" data-category="realestate">
         <div>
+          <figure class="card-media">
+            <img src="assets/factorydr.jpg" alt="전국공장박사 공장·창고·토지 중개" width="1200" height="750" loading="lazy" />
+          </figure>
           <div class="card-top">
             <span class="tag biz">공장 · 창고 · 토지 중개</span>
             <span class="region">대구·전국</span>
