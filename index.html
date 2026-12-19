@@ -317,6 +317,65 @@
       border-color: var(--line);
     }
 
+    .record {
+      margin-top: 26px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 22px 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .record-kicker {
+      margin: 0 0 8px;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+    }
+
+    .record h2 {
+      margin: 0 0 8px;
+      font-size: clamp(19px, 3.4vw, 24px);
+      line-height: 1.35;
+      letter-spacing: -0.02em;
+    }
+
+    .record-lead {
+      margin: 0 0 16px;
+      font-size: 14px;
+      color: var(--text-muted);
+      max-width: 680px;
+    }
+
+    .record-tags {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .record-tags li {
+      display: inline-flex;
+      align-items: center;
+      min-height: 36px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      background: var(--surface-soft);
+      border: 1px solid var(--line);
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .record-note {
+      margin: 14px 0 0;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
     footer {
       margin-top: 26px;
       text-align: center;
@@ -547,6 +606,21 @@
         </div>
       </article>
     </main>
+
+    <section class="record" aria-labelledby="record-title">
+      <p class="record-kicker">주요 컨설팅 · 파트너 이력</p>
+      <h2 id="record-title">국내외 100여 개 기업·기관 경영 컨설팅 및 온라인 마케팅·브랜드 성장 지원</h2>
+      <p class="record-lead">다양한 업종의 기업·기관과 함께하며 쌓아온 주요 컨설팅·파트너 이력입니다. 경영 컨설팅부터 온라인 마케팅·브랜드 성장 지원까지 폭넓게 이어오고 있습니다.</p>
+      <ul class="record-tags" aria-label="주요 고객사 및 파트너">
+        <li>디케어 건강검진센터</li>
+        <li>디센터1976</li>
+        <li>경일대학교</li>
+        <li>광주금호호텔</li>
+        <li>맘스스토리</li>
+        <li>성화푸드</li>
+        <li>피어리</li>
+      </ul>
+    </section>
 
     <footer>
       문의 및 정보 수정 요청은 담당자 채널을 통해 언제든 업데이트됩니다.
