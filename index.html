@@ -256,6 +256,35 @@
       gap: 8px;
     }
 
+    .service-links {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 6px;
+      margin-top: 10px;
+    }
+
+    .service-chip {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 36px;
+      padding: 6px 8px;
+      border-radius: 10px;
+      background: var(--surface-soft);
+      border: 1px solid var(--line);
+      color: var(--text);
+      font-size: 12px;
+      font-weight: 600;
+      text-decoration: none;
+      text-align: center;
+      line-height: 1.25;
+    }
+
+    .service-chip:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
     .btn {
       flex: 1;
       min-height: 44px;
@@ -445,14 +474,24 @@
         <div>
           <div class="card-top">
             <span class="tag care">홈케어 · 태양광 청소</span>
-            <span class="region">대구·경북·경남</span>
+            <span class="region">대구·창원·전국</span>
           </div>
           <h2>(주)에버퓨리 (EVERPURI)</h2>
-          <p class="desc">가정용 에어컨·세탁기 분해청소부터 관공서·기업 위생관리, 독일산 로봇을 활용한 태양광 발전소 패널 청소까지.</p>
+          <p class="desc">대구 리뷰 1,391건 · 창원 리뷰 112건! 16단계 완전분해 홈케어부터 전국 태양광 로봇청소·창업 아카데미까지.</p>
           <ul class="meta">
             <li><strong>본사</strong> 대구 동구 동내로 76 한국메디벤처센터</li>
             <li><strong>대표</strong> 1522-4396</li>
           </ul>
+          <div class="service-links" aria-label="에버퓨리 서비스별 바로가기">
+            <a class="service-chip" href="https://naver.me/GgOQAyH3" target="_blank" rel="noopener">대구 에어컨·세탁기</a>
+            <a class="service-chip" href="https://naver.me/5Z11l727" target="_blank" rel="noopener">창원·김해 에어컨</a>
+            <a class="service-chip" href="https://naver.me/GDQSbrOv" target="_blank" rel="noopener">태양광 로봇청소</a>
+            <a class="service-chip" href="https://naver.me/FZoSuMNh" target="_blank" rel="noopener">창업 교육 아카데미</a>
+            <a class="service-chip" href="https://naver.me/58qEEjWK" target="_blank" rel="noopener">비둘기 퇴치·청소</a>
+            <a class="service-chip" href="https://naver.me/FRuLha69" target="_blank" rel="noopener">건물 소독·방역</a>
+            <a class="service-chip" href="https://naver.me/5yW42bSu" target="_blank" rel="noopener">매트리스 케어</a>
+            <a class="service-chip" href="https://naver.me/FDGdKSba" target="_blank" rel="noopener">전열교환기 필터</a>
+          </div>
         </div>
         <div class="actions">
           <a class="btn btn-primary" href="https://everpuri.com/" target="_blank" rel="noopener">공식 홈페이지</a>
